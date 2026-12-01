@@ -80,7 +80,3 @@ The result is `dist/Nova.exe`.
 | `nova.ico` | Application icon |
 
 Generated at runtime: `settings.json`, `profile/`.
-
-## License
-
-Add a license here, for example MIT.
